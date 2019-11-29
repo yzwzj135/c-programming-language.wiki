@@ -11,6 +11,8 @@
 浙江大学的一个在线练习编程的平台：https://pintia.cn/
 苏大文正的网络课程平台 ：http://sdwz.fanya.chaoxing.com/portal
 
+计算机架构教程推荐：https://book.douban.com/subject/5333562/
+
 学生需要尽快购买自己的笔记本电脑，对于电脑的推荐配置要求：至少16GB内存，4个物理核，8个逻辑核以上的cpu，将来如果要学习人工智能的，需要采购带有独立中高端显卡笔记本， 尽量选择ssd 512GB的硬盘预装windows 10正版的系统。
 
 搭建开发环境
